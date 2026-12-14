@@ -3,7 +3,7 @@ package arrays;
 public class Array2D {
     public static void main(String[] args) {
 
-        int[][] arr = {{21, 89}, {22, 65}};
+        int[][] arr = {{35, 89}, {22, 65}};
         System.out.println(arr[1][0]);
 
         int[][] numArr = new int[3][2];
